@@ -1,0 +1,25 @@
+#Test connectivity using Test-NetContection against the Tallscale IP on port 3309 StestResult Test BetConnection Computerone Sony TAILSCALE IP Port 3389
+
+if (not StestResult.TopTestSucceeded)
+
+Write-Error "TCP connection to RDP port 3389 failed
+
+exit 1
+
+rite-lost connectivity successfull"
+
+run:
+
+Mrite-Host "Address: Seny: TAILSCALE IP
+
+ROP ACCESS
+
+Write-Host "Username: ROP
+
+Write-Host "Password: $(echo Senv: ROP CREDS) Host
+
+Keep runner active indefinitely (or until manually cancelled) while ($true) {
+
+Write-Host "[$(Get-Date)] ROP Active Ctrl in workflow to terminate"
+
+-Sleep -Seconds 300
